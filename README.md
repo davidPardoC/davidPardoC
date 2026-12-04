@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working at CookUnity<br>🌱 I’m currently learning AI Engineering an MLOps<br>👯 I’m looking to collaborate on Open Source projects based on Javascript, Typescript and Go<br>👨‍💻 All of my projects are available at https://www.davidpardo.dev/projects<br>💬 Ask me about React, Next.Js, Node, NestJs and Go<br>📫 How to reach me pardodavid10@gmail.com<br>📄 Know about my experiences https://www.davidpardo.dev/experience
+🔭 I’m currently working at CookUnity<br>🌱 I’m currently learning AI Engineering an MLOps<br>👯 I’m looking to collaborate on Open Source projects based on Javascript, Typescript and Go<br>👨‍💻 All of my projects are available at [https://www.davidpardo.dev/projects](https://davidpardo.dev/)<br>💬 Ask me about React, Next.Js, Node, NestJs and Go<br>📫 How to reach me pardodavid10@gmail.com<br>📄 Know about my experiences https://www.davidpardo.dev/experience
 
 
 ## 🌐 Socials:
